@@ -1,5 +1,5 @@
-# Willkommen im Arduino_Sensorknoten Wiki!
+# Welcome to the Arduino Sensor Node Wiki!
 
-Dieser Sensorknoten
+
 
 
